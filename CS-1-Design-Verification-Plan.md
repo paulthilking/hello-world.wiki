@@ -11,3 +11,9 @@ The CS-1 verification plan includes the following testbenches. This spec outline
 * ## **FP Testbench(es)**
 
      One or more testbenches to test the floating point units in isolation. See the [second page](https://github.com/paulthilking/hello-world/wiki/A-second-page)
+
+Notes:
+* Somewhere document our plans for a register description language.
+* Running “real” stimulus from the sw model in the Tile Testbench.
+* Stuff like file based stimulus vs sequences
+
