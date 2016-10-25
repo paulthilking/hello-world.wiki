@@ -10,4 +10,4 @@ The purpose of this testbench is to test the CE to make sure it conforms to the 
 
 ## FP Testbench(es)
 
-Testbenches to test individual floating point units. See the [second page](https://github.com/paulthilking/hello-world/wiki/)
+Testbenches to test individual floating point units. See the [second page](https://github.com/paulthilking/hello-world/wiki/A-second-page)
