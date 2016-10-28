@@ -17,3 +17,4 @@ Notes:
 * Running “real” stimulus from the sw model in the Tile Testbench.
 * Stuff like file based stimulus vs sequences
 
+[Block Diagram](hello-world/draw_io.xml)
